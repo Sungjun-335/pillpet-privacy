@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Vitamin Pet (영양제 알림펫)</title>
+  <meta name="description" content="Privacy Policy for the Vitamin Pet app" />
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7; color: #1f2937; background: #ffffff;
+      max-width: 760px; margin: 0 auto; padding: 32px 20px 80px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e7eb; background: #0f1115; }
+      a { color: #7dd3fc; }
+      th { background: #1f2430 !important; }
+      td, th { border-color: #2b3140 !important; }
+      .meta, .note { color: #9ca3af; }
+      .card { background: #161922; border-color: #2b3140; }
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    h2 { font-size: 1.18rem; margin: 32px 0 10px; padding-top: 8px; border-top: 1px solid #e5e7eb; }
+    h2:first-of-type { border-top: none; }
+    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 8px; }
+    .lang { font-size: 0.9rem; margin: 8px 0 20px; }
+    a { color: #2563eb; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+    th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f9fafb; }
+    ul { padding-left: 20px; }
+    li { margin: 4px 0; }
+    code { background: rgba(127,127,127,0.15); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px 16px; margin: 16px 0; }
+    .note { color: #6b7280; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Vitamin Pet (영양제 알림펫)</strong> · package <code>com.yaksson.pillcheck</code></p>
+  <p class="meta">Effective date: June 14, 2026 · Last updated: June 14, 2026</p>
+  <p class="lang">🌐 한국어: <a href="./privacy-policy.html">개인정보처리방침 (한국어)</a></p>
+
+  <p>This policy explains how <strong>Vitamin Pet</strong> ("the App") handles your information.
+  The App's core data (supplement/medication records, pet state, settings) is
+  <strong>stored only on your device and is never sent to any external server.</strong></p>
+
+  <div class="card">
+    <strong>At a glance</strong>
+    <ul>
+      <li>The App has no sign-up and <strong>does not collect personal identifiers</strong> such as name, email, or phone number.</li>
+      <li>Medication records, pet, and settings are stored <strong>only on your device</strong> (cloud backup disabled).</li>
+      <li>The free version shows <strong>Google AdMob ads</strong>, which use an <strong>Advertising ID</strong>.</li>
+      <li>Premium (ad removal) is processed via <strong>Google Play Billing</strong>; the App never receives your payment details.</li>
+    </ul>
+  </div>
+
+  <h2>1. Information We Collect and Use</h2>
+  <table>
+    <thead>
+      <tr><th>Item</th><th>Collected by</th><th>Purpose</th><th>Where stored</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Advertising ID (GAID)</td>
+        <td>Google AdMob (ad SDK)</td>
+        <td>Serving and measuring ads (free version only)</td>
+        <td>Sent to Google</td>
+      </tr>
+      <tr>
+        <td>Supplement/medication records, pet state, theme &amp; reminder settings</td>
+        <td>The App</td>
+        <td>Providing medication tracking, reminders, and pet features</td>
+        <td>On-device only (not transmitted)</td>
+      </tr>
+      <tr>
+        <td>Purchase state (whether premium is active)</td>
+        <td>Google Play Billing + the App</td>
+        <td>Verifying/restoring purchases such as ad removal</td>
+        <td>Payment handled by Google; active flag stored on-device</td>
+      </tr>
+      <tr>
+        <td>Network connectivity state</td>
+        <td>The App</td>
+        <td>Checking whether ad requests are possible</td>
+        <td>Not stored</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">The App collects no other personal data and does not access location, contacts,
+  photos, or microphone.</p>
+
+  <h2>2. Third Parties</h2>
+  <ul>
+    <li><strong>Google AdMob</strong> (ads): uses the Advertising ID to serve ads.
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>,
+      <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob data handling</a></li>
+    <li><strong>Google Play Billing</strong> (in-app purchase): payments are processed by Google Play; the App does not collect or store payment methods such as card numbers.</li>
+  </ul>
+
+  <h2>3. Permissions</h2>
+  <table>
+    <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Show medication-time reminders</td></tr>
+      <tr><td>Exact alarms (SCHEDULE_EXACT_ALARM)</td><td>Fire reminders precisely at the scheduled time</td></tr>
+      <tr><td>Display over other apps (SYSTEM_ALERT_WINDOW)</td><td>Float the "reminder pet" over the home screen</td></tr>
+      <tr><td>Foreground service (FOREGROUND_SERVICE, SPECIAL_USE)</td><td>Keep the pet running while it is on screen</td></tr>
+      <tr><td>Boot completed (RECEIVE_BOOT_COMPLETED)</td><td>Re-register reminders after a restart</td></tr>
+      <tr><td>Vibrate (VIBRATE)</td><td>Reminder / interaction feedback</td></tr>
+      <tr><td>Internet &amp; network state</td><td>Ad requests</td></tr>
+      <tr><td>Advertising ID (AD_ID)</td><td>AdMob advertising identifier</td></tr>
+      <tr><td>In-app billing (BILLING)</td><td>Premium (ad removal) purchase</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Retention and Deletion</h2>
+  <p>All on-device data (records, pet, settings) is <strong>deleted when you uninstall the App</strong>.
+  The App keeps no user data on any server. Advertising-ID-related data follows Google's policies;
+  you can reset your Advertising ID or limit ad personalization in your device settings.</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>The App is not primarily directed to children under 13 and does not knowingly collect children's personal information.</p>
+
+  <h2>6. Security</h2>
+  <p>Network traffic (ads and billing) is encrypted in transit (HTTPS/TLS). Potentially sensitive
+  records such as medication data are never transmitted and remain only on your device.</p>
+
+  <h2>7. Changes</h2>
+  <p>This policy may be updated to reflect legal or service changes; updates are posted on this page,
+  and the effective date is revised for material changes.</p>
+
+  <h2>8. Contact</h2>
+  <p>Privacy inquiries: <a href="mailto:yy95211@gmail.com">yy95211@gmail.com</a></p>
+
+  <p class="note" style="margin-top:32px">Note: The App is a tool to help you <strong>record and get reminders</strong>
+  for supplements/medication. It does not provide medical diagnosis, treatment, or prevention.</p>
+</body>
+</html>
